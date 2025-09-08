@@ -10,14 +10,11 @@ function Footer() {
             href="https://www.botivate.in/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-400 hover:text-blue-300 transition-colors duration-200 font-semibold hover:underline"
           >
             Botivate
           </a>
         </p>
-        <p className="text-xs text-gray-400 mt-1">
-          © {new Date().getFullYear()} All rights reserved.
-        </p>
+      
       </div>
     </footer>
   );

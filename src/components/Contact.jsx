@@ -111,11 +111,8 @@ const Contact = () => {
           <div className="bg-white rounded-2xl shadow-lg p-8 md:p-12">
             <div className="space-y-8">
               <div className="text-center">
-                <p className="text-lg font-semibold text-gray-900 mb-4">Call or WhatsApp</p>
-                <p className="text-2xl font-bold text-blue-500">+91 9993023243</p>
-                <a href="https://wa.me/919993023243" className="inline-block mt-4 bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-500 transition-all duration-300 font-semibold">
-                  <MessageCircle className="inline h-5 w-5 mr-2" /> WhatsApp Chat now
-                </a>
+                <p className="text-lg font-semibold text-gray-900 mb-4">Contact Us</p>
+                <p className="text-gray-600">Get in touch with our team for any questions or support.</p>
               </div>
               <div className="grid md:grid-cols-3 gap-8 text-center">
                 <div>
